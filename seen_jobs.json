@@ -7704,7 +7704,7 @@
     "url": "https://jobs.lever.co/CesiumAstro/a4f5cae0-43fc-434f-9e14-1b5caacb6bc7"
   },
   "https://www.zipline.com/open-roles?gh_jid=7978843003": {
-    "title": "Embedded Engineering Intern - Summer 2027",
+    "title": "Embedded Systems Intern - Summer 2027",
     "url": "https://www.zipline.com/open-roles?gh_jid=7978843003"
   },
   "https://parsons.wd5.myworkdayjobs.com/en-us/search/job/us---ca-pasadena/landscape-architecture-intern_r185154": {
@@ -8768,8 +8768,8 @@
     "url": "https://job-boards.greenhouse.io/formlabsinternships/jobs/8186619"
   },
   "https://liveoakbancshares.wd1.myworkdayjobs.com/en-us/live_oak/job/wilmington-nc/summer-2027-intern--architecture-engineering_r-002630": {
-    "title": "Summer 2027 Intern: Architecture/Engineering",
-    "url": "https://liveoakbancshares.wd1.myworkdayjobs.com/en-US/live_oak/job/Wilmington-NC/Summer-2027-Intern--Architecture-Engineering_R-002630"
+    "title": "Architecture/Engineering Intern",
+    "url": "https://liveoakbancshares.wd1.myworkdayjobs.com/en-US/Live_Oak/job/Wilmington-NC/Summer-2027-Intern--Architecture-Engineering_R-002630"
   },
   "https://jobs.ashbyhq.com/bedrock-robotics/07b55743-d5c4-4347-bfac-000821317b13": {
     "title": "2027 Internship Evaluation Engineer, Metric Prototyping",
@@ -10508,8 +10508,8 @@
     "url": "https://go.vansh.nyc/Ls"
   },
   "https://go.vansh.nyc/lv": {
-    "title": "Embedded Software Engineering Intern",
-    "url": "https://go.vansh.nyc/Lv"
+    "title": "Software Developer Intern, Tactical System Prototyping and Deployment",
+    "url": "https://go.vansh.nyc/LV"
   },
   "https://go.vansh.nyc/ly": {
     "title": "Embedded Software Engineer Intern",
@@ -12786,5 +12786,69 @@
   "https://trimble.wd1.myworkdayjobs.com/en-us/trimblecareers/job/us---oh-dayton/firmware-engineering-intern_r58163": {
     "title": "Firmware Engineering Intern",
     "url": "https://trimble.wd1.myworkdayjobs.com/en-US/trimblecareers/job/US---OH-Dayton/Firmware-Engineering-Intern_R58163"
+  },
+  "https://go.vansh.nyc/1ni": {
+    "title": "Digital Signal Processing Intern",
+    "url": "https://go.vansh.nyc/1NI"
+  },
+  "https://go.vansh.nyc/1nn": {
+    "title": "Firmware Engineer Intern",
+    "url": "https://go.vansh.nyc/1NN"
+  },
+  "https://go.vansh.nyc/1o8": {
+    "title": "Undergraduate AI Security & Security Architecture Intern",
+    "url": "https://go.vansh.nyc/1O8"
+  },
+  "https://go.vansh.nyc/1oc": {
+    "title": "SOC Analyst Intern",
+    "url": "https://go.vansh.nyc/1Oc"
+  },
+  "https://go.vansh.nyc/1om": {
+    "title": "Software Architecture Intern",
+    "url": "https://go.vansh.nyc/1Om"
+  },
+  "https://go.vansh.nyc/1ot": {
+    "title": "System Software Intern, Embedded",
+    "url": "https://go.vansh.nyc/1Ot"
+  },
+  "https://go.vansh.nyc/1ob": {
+    "title": "Embedded Software Engineering Intern",
+    "url": "https://go.vansh.nyc/1OB"
+  },
+  "https://go.vansh.nyc/1of": {
+    "title": "FPGA Design Intern",
+    "url": "https://go.vansh.nyc/1OF"
+  },
+  "https://boards.greenhouse.io/lightmatter/jobs/5492829008": {
+    "title": "Firmware Intern",
+    "url": "https://boards.greenhouse.io/lightmatter/jobs/5492829008"
+  },
+  "https://www.tesla.com/careers/search/job/291586": {
+    "title": "Electrical Design Engineer Intern - Battery Electronics",
+    "url": "https://www.tesla.com/careers/search/job/291586"
+  },
+  "https://job-boards.greenhouse.io/tensordyne/jobs/8967812002": {
+    "title": "System Software / Embedded Intern",
+    "url": "https://job-boards.greenhouse.io/tensordyne/jobs/8967812002"
+  },
+  "https://jobs.ashbyhq.com/shield/35c4e10c-ec77-46dd-b587-e847c9618a29/application?embed=true": {
+    "title": "Perception Software Engineering Intern - Hardware Test - Software Engineering",
+    "url": "https://jobs.ashbyhq.com/shield/35c4e10c-ec77-46dd-b587-e847c9618a29/application?embed=true"
+  },
+  "https://jobs.smartrecruiters.com/intuitive/744000164668489": {
+    "title": "Embedded Software Engineer Intern",
+    "url": "https://jobs.smartrecruiters.com/Intuitive/744000164668489"
+  },
+  "https://jobs.smartrecruiters.com/boschgroup/744000164562040": {
+    "title": "Mandatory Internship UX/UI Design and Prototyping for Connected Products - Bosch eBike Systems",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164562040"
+  },
+  "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8962812002": {
+    "title": "2027 Summer Intern, AI Algorithm Design for 6G Wireless Communication",
+    "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8962812002"
+  },
+  "pw::https://www.onsemi.com/careers/career-opportunities::#5fecf29568bc90fe": {
+    "title": "Page changed - check Page: onsemi (may mean applications opened)",
+    "url": "https://www.onsemi.com/careers/career-opportunities"
   }
 }
