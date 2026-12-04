@@ -7488,11 +7488,11 @@
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000144513250"
   },
   "https://lifeattiktok.com/search/7675517686256863541": {
-    "title": "Software Engineer Intern - TikTok Search Architecture",
+    "title": "Software Engineer Intern - TikTok Search Architecture - 2027 Summer",
     "url": "https://lifeattiktok.com/search/7675517686256863541"
   },
   "https://lifeattiktok.com/search/7672930401597671733": {
-    "title": "Software Engineer Intern - Recommendation Architecture - Feeds Infrastructure",
+    "title": "Software Engineer Intern - Recommendation Architecture - Feeds Infrastructure - 2027 Summer",
     "url": "https://lifeattiktok.com/search/7672930401597671733"
   },
   "https://lifeattiktok.com/search/7672926068681951493": {
@@ -12400,7 +12400,7 @@
     "url": "https://jobs.smartrecruiters.com/RenesasElectronics/744000162544079"
   },
   "https://job-boards.greenhouse.io/scoutspace/jobs/5489232008": {
-    "title": "Embedded Firmware Engineer Intern",
+    "title": "Embedded Firmware Engineering Intern - Summer 2027",
     "url": "https://job-boards.greenhouse.io/scoutspace/jobs/5489232008"
   },
   "https://lucidmotors.com/careers/search/5290800007?gh_jid=5290800007": {
@@ -12906,5 +12906,29 @@
   "https://careers-garmin.icims.com/jobs/19887/job": {
     "title": "Embedded Software Engineer Intern - Audio Products",
     "url": "https://careers-garmin.icims.com/jobs/19887/job"
+  },
+  "https://roche.wd3.myworkdayjobs.com/roche-ext/job/tucson/xmlname-2027-summer-intern---systems---hardware-development_202610-127280-2": {
+    "title": "Systems & Hardware Development Intern",
+    "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Tucson/XMLNAME-2027-Summer-Intern---Systems---Hardware-Development_202610-127280-2"
+  },
+  "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/buffalo-ny/intern--electrical-engineering---fpga-design_r-26-21620": {
+    "title": "Electrical Engineer Intern - FPGA Design",
+    "url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--Electrical-Engineering---FPGA-Design_R-26-21620"
+  },
+  "https://jobs.ashbyhq.com/starfish-space-inc/b7507c26-5153-4cb7-a754-683218178a4c/application?embed=true": {
+    "title": "Electrical Engineering Intern",
+    "url": "https://jobs.ashbyhq.com/starfish-space-inc/b7507c26-5153-4cb7-a754-683218178a4c/application?embed=true"
+  },
+  "https://jabil.wd5.myworkdayjobs.com/jabil_careers/job/st-petersburgtampa-fl/software-engineer-intern--power-electronics-_j2470637": {
+    "title": "Software Engineer Intern - Power Electronics",
+    "url": "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Software-Engineer-Intern--Power-Electronics-_J2470637"
+  },
+  "https://silabs.wd1.myworkdayjobs.com/en-us/internships/job/espoo/summer-internship--module-hardware-2027_21196": {
+    "title": "Summer Internship, Module Hardware 2027",
+    "url": "https://silabs.wd1.myworkdayjobs.com/en-US/internships/job/Espoo/Summer-Internship--Module-Hardware-2027_21196"
+  },
+  "https://job-boards.greenhouse.io/metron/jobs/5316213007": {
+    "title": "Technical Summer Internship - Electrical Engineering & Applied Computing",
+    "url": "https://job-boards.greenhouse.io/metron/jobs/5316213007"
   }
 }
