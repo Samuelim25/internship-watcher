@@ -1,6 +1,6 @@
 # Top picks (auto-generated)
 
-_FPGA / ASIC / RTL and DSP roles, anywhere in the US. 125 of 464 open roles. Rebuilt every sweep: 2026-12-05 17:01 UTC._
+_FPGA / ASIC / RTL and DSP roles, anywhere in the US. 125 of 464 open roles. Rebuilt every sweep: 2026-12-05 23:10 UTC._
 
 Ranked by Sam's criteria: RTL implementing DSP first, then FPGA design, ASIC / SoC / RTL, then DSP with no RTL named. Pure RF is hidden. Within each, sweet-spot employers (mid-size silicon and defense) before the household names. 🇺🇸 marks a role that asks for US citizenship or a clearance.
 
