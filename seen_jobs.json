@@ -11344,7 +11344,7 @@
     "url": "https://go.vansh.nyc/1rJ"
   },
   "https://jobs.smartrecruiters.com/westerndigital/744000160975864": {
-    "title": "Summer 2027 Intern - Hardware Engineering",
+    "title": "Hardware Engineering Intern",
     "url": "https://jobs.smartrecruiters.com/WesternDigital/744000160975864"
   },
   "https://jobs.ashbyhq.com/regent/9f25824f-486e-4d3a-b444-116b474619d7": {
@@ -13410,5 +13410,17 @@
   "https://job-boards.greenhouse.io/figureai/jobs/4736969006": {
     "title": "Embedded Software Engineer Intern",
     "url": "https://job-boards.greenhouse.io/figureai/jobs/4736969006"
+  },
+  "https://www.tesla.com/careers/search/job/289496": {
+    "title": "Embedded Software Engineer Intern - Silicon Development",
+    "url": "https://www.tesla.com/careers/search/job/289496"
+  },
+  "https://careers.rivian.com/jobs/34307?icims=1&lang=en-us": {
+    "title": "Electrical Hardware Intern - Design & Test",
+    "url": "https://careers.rivian.com/jobs/34307?icims=1&lang=en-us"
+  },
+  "https://qualcomm.eightfold.ai/careers/job/446720737089": {
+    "title": "Embedded Engineering Intern - Interim Engineering Intern - SW",
+    "url": "https://qualcomm.eightfold.ai/careers/job/446720737089"
   }
 }
