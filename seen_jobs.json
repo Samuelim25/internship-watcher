@@ -7844,7 +7844,7 @@
     "url": "https://sbdinc.wd1.myworkdayjobs.com/en-US/stanley_black_decker_career_site/job/Towson-MD-United-States/Embedded-Engineering-Summer-Intern-2027_REQ-1000052019"
   },
   "https://jobs.ashbyhq.com/apex-technology-inc/4203604c-2330-4c89-8432-37af718a6bda": {
-    "title": "Software Engineering Internship - Embedded Systems - Spring or Summer 2027",
+    "title": "Software Engineering Internship, Embedded Systems (Spring or Summer 2027)",
     "url": "https://jobs.ashbyhq.com/apex-technology-inc/4203604c-2330-4c89-8432-37af718a6bda"
   },
   "https://intel.wd1.myworkdayjobs.com/en-us/external/job/us-oregon-hillsboro/platform-hardware-and-systems-engineering---intern--bachelor-s_jr0286827": {
@@ -13488,7 +13488,7 @@
     "url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Blacksburg-VA/Intern--Design-Engineering---Embedded-Systems_R-26-22086"
   },
   "https://jobs.ashbyhq.com/apex-technology-inc/67d59485-3586-43cf-9889-65e0b7615064": {
-    "title": "Software Engineering (FPGA) Internship (Summer 2027)",
+    "title": "Software Engineering - FPGA Internship - Summer 2027",
     "url": "https://jobs.ashbyhq.com/apex-technology-inc/67d59485-3586-43cf-9889-65e0b7615064"
   },
   "https://apply.careers.microsoft.com/careers/job/1970393557140508": {
@@ -13498,5 +13498,17 @@
   "https://jobs.ashbyhq.com/apex-technology-inc/67d59485-3586-43cf-9889-65e0b7615064/application?embed=true": {
     "title": "Software Engineering Intern - FPGA",
     "url": "https://jobs.ashbyhq.com/apex-technology-inc/67d59485-3586-43cf-9889-65e0b7615064/application?embed=true"
+  },
+  "https://go.vansh.nyc/25u": {
+    "title": "Embedded Systems Engineering Intern",
+    "url": "https://go.vansh.nyc/25U"
+  },
+  "https://micron.wd1.myworkdayjobs.com/en-us/external/job/san-jose-ca/intern---ssd-firmware_jr120703": {
+    "title": "Intern - SSD Firmware",
+    "url": "https://micron.wd1.myworkdayjobs.com/en-US/external/job/San-Jose-CA/Intern---SSD-Firmware_JR120703"
+  },
+  "https://moog.wd5.myworkdayjobs.com/en-us/moog_external_career_site/job/blacksburg-va/intern--design-engineering---embedded-systems_r-26-22086": {
+    "title": "Intern - Design Engineering - Embedded Systems",
+    "url": "https://moog.wd5.myworkdayjobs.com/en-US/moog_external_career_site/job/Blacksburg-VA/Intern--Design-Engineering---Embedded-Systems_R-26-22086"
   }
 }
