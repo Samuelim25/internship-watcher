@@ -1,6 +1,6 @@
 # Top picks (auto-generated)
 
-_FPGA / ASIC / RTL and DSP roles, anywhere in the US. 134 of 508 open roles. Rebuilt every sweep: 2026-12-20 14:20 UTC._
+_FPGA / ASIC / RTL and DSP roles, anywhere in the US. 132 of 507 open roles. Rebuilt every sweep: 2026-12-20 19:15 UTC._
 
 Ranked by Sam's criteria: RTL implementing DSP first, then FPGA design, ASIC / SoC / RTL, then DSP with no RTL named. Pure RF is hidden. Within each, sweet-spot employers (mid-size silicon and defense) before the household names. 🇺🇸 marks a role that asks for US citizenship or a clearance.
 
@@ -138,8 +138,6 @@ Ranked by Sam's criteria: RTL implementing DSP first, then FPGA design, ASIC / S
 - [Hewlett Packard Enterprise — Hardware Engineer Intern](https://go.vansh.nyc/1nA) — Sunnyvale, CA
 - [Hewlett Packard Enterprise — Hardware Engineering Design Intern](https://go.vansh.nyc/c3) — Roseville, CA
 - [Hewlett Packard Enterprise — Hardware Engineering Intern](https://go.vansh.nyc/1ed) — Westford, MA
-- [intuitivemachines — Intern, Electrical Hardware Engineering - Digital](https://intuitivemachines.wd115.myworkdayjobs.com/en-US/lanterisspace/job/San-Jose-CA/Intern--Electrical-Hardware-Engineering---Digital_R24630) — San Jose, CA
-- [intuitivemachines — Intern, Electrical Hardware Engineering - Power & Analog](https://intuitivemachines.wd115.myworkdayjobs.com/en-US/lanterisspace/job/San-Jose-CA/Intern--Electrical-Hardware-Engineering---Power---Analog_R24629) — San Jose, CA
 - [inversionspace — RF Engineer - Summer Internship 2027](https://job-boards.greenhouse.io/inversionspace/jobs/4743497005) — Playa Vista, California, United States
 - [Keysight Technologies — R&D Hardware Engineer Intern](https://go.vansh.nyc/ce) — Santa Clara, CA
 - [Lanteris Space — Electrical Hardware Engineering Intern, Digital](https://go.vansh.nyc/24T) 🇺🇸 — San Jose, CA
