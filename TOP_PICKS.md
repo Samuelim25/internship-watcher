@@ -1,6 +1,6 @@
 # Top picks (auto-generated)
 
-_FPGA / ASIC / RTL and DSP roles, anywhere in the US. 130 of 500 open roles. Rebuilt every sweep: 2026-12-22 03:48 UTC._
+_FPGA / ASIC / RTL and DSP roles, anywhere in the US. 132 of 504 open roles. Rebuilt every sweep: 2026-12-22 11:19 UTC._
 
 Ranked by Sam's criteria: RTL implementing DSP first, then FPGA design, ASIC / SoC / RTL, then DSP with no RTL named. Pure RF is hidden. Within each, sweet-spot employers (mid-size silicon and defense) before the household names. 🇺🇸 marks a role that asks for US citizenship or a clearance.
 
@@ -54,7 +54,6 @@ Ranked by Sam's criteria: RTL implementing DSP first, then FPGA design, ASIC / S
 - [Seagate Technology — Summer Intern - GPU-Accelerated Atomistic Magnetic Modeling](https://seagatecareers.com/job/Bloomington-Summer-Intern-GPU-Accelerated-Atomistic-Magnetic-Modeling-(PhD)-MN/1460325700/?ats=successfactors) — United States
 - [Tenstorrent — Hardware Intern, Architecture, AI HW & SoC](https://go.vansh.nyc/1qf) — Austin, TX, Boston, MA, Fort Collins, CO, Santa Clara, CA
 - [ambarella — ASIC Design Engineer Intern](https://ambarella.wd108.myworkdayjobs.com/en-US/ambarella/job/US-Headquarters/ASIC-Design-Engineer-Intern_JR100357) — US Headquarters
-- [Bertelsmann-Jobs — SOC Analyst Intern](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000167743534) — Riga, lv
 - [ByteDance — ASIC Design Engineer Intern - Video Silicon IP](https://jobs.bytedance.com/en/position/7670332179383699717/detail) — San Jose, CA
 - [ByteDance — ASIC Design Engineer Intern, Video Silicon IP](https://go.vansh.nyc/14u) — San Jose, CA
 - [Caesars Entertainment — SOC Cybersecurity Intern](https://go.vansh.nyc/1QQ) — Las Vegas, NV
@@ -77,6 +76,9 @@ Ranked by Sam's criteria: RTL implementing DSP first, then FPGA design, ASIC / S
 - [Amazon — ASIC Engineer Intern](https://go.vansh.nyc/hA) ⚡elite — Seattle, WA, Austin, TX, Cupertino, CA
 - [Amazon — ASIC Engineer Intern](https://amazon.jobs/en/jobs/10626600/application-specific-integrated-circut-asic-engineer-intern-summer-2027-project-leo) ⚡elite — Austin, TX, Redmond, WA, Sunnyvale, CA, San Diego, CA
 - [Amazon — Application-Specific Integrated Circuit (ASIC) Engineer Intern, Project Leo](https://go.vansh.nyc/1XU) 🇺🇸 ⚡elite — Redmond, WA
+- [Amazon (AWS / Robotics / all) — ASIC Engineer Intern, Annapurna Labs - 2027](https://www.amazon.jobs/en/jobs/10517535/asic-engineer-intern-annapurna-labs-2027) ⚡elite — Cupertino, California, USA
+- [Amazon (AWS / Robotics / all) — ASIC Engineer Intern, Summer 2027](https://www.amazon.jobs/en/jobs/10576619/asic-engineer-intern-summer-2027) ⚡elite — Sunnyvale, California, USA
+- [Amazon (AWS / Robotics / all) — Application-Specific Integrated Circut (ASIC) Engineer Intern - Summer 2027, Project Leo](https://www.amazon.jobs/en/jobs/10626600/application-specific-integrated-circut-asic-engineer-intern-summer-2027-project-leo) 🇺🇸 ⚡elite — Redmond, Washington, USA
 - [Defense: SpaceX (silicon) — Summer 2027 Silicon Engineering Internship/Co-op](https://boards.greenhouse.io/spacex/jobs/8621763002?gh_jid=8621763002) 🇺🇸 ⚡elite — Flexible - Any SpaceX Site
 - [Google — Silicon Engineering Intern](https://www.google.com/about/careers/applications/jobs/results/136529930677560006) ⚡elite — Madison, WI, Austin, TX, Sunnyvale, CA
 - [Marvell — RTL Design Intern](https://go.vansh.nyc/1Uq) ⚡elite — Santa Clara, CA
