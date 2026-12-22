@@ -1,6 +1,6 @@
 # Top picks (auto-generated)
 
-_FPGA / ASIC / RTL and DSP roles, anywhere in the US. 132 of 504 open roles. Rebuilt every sweep: 2026-12-22 11:19 UTC._
+_FPGA / ASIC / RTL and DSP roles, anywhere in the US. 131 of 499 open roles. Rebuilt every sweep: 2026-12-22 19:08 UTC._
 
 Ranked by Sam's criteria: RTL implementing DSP first, then FPGA design, ASIC / SoC / RTL, then DSP with no RTL named. Pure RF is hidden. Within each, sweet-spot employers (mid-size silicon and defense) before the household names. 🇺🇸 marks a role that asks for US citizenship or a clearance.
 
@@ -109,7 +109,6 @@ Ranked by Sam's criteria: RTL implementing DSP first, then FPGA design, ASIC / S
 - [Micron Technology — SSD Hardware Engineering Intern](https://go.vansh.nyc/1QH) — Longmont, CO
 - [samsungresearchamericainternship — 2027 Summer Intern, AI Algorithm Design for 6G Wireless Communication](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8962812002) — 6105 Tennyson Pkwy, Suite 300, Plano TX 75024
 - [samsungresearchamericainternship — 2027 Summer Intern, Wireless Connectivity & AI Incubation Research](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971836002) — 6105 Tennyson Pkwy, Suite 300, Plano TX 75024
-- [Seagate Technology — Hardware Engineering Design Intern](https://seagatecareers.com/job/Shakopee-Hardware-Engineering-Design-Summer-Internship-MN/1447935400/?ats=successfactors) — Shakopee, MN
 - [Western Digital — Hardware Engineering Intern](https://go.vansh.nyc/1sa) — San Jose, CA
 - [Western Digital — Hardware Engineering Intern](https://jobs.smartrecruiters.com/WesternDigital/744000160975864) — Fremont, CA, Rochester, MN, San Jose, CA, Irvine, CA, Colorado Springs, CO, Longmont, CO
 - [Apple — Hardware Engineering Intern](https://go.vansh.nyc/1tl) ⚡elite — United States
