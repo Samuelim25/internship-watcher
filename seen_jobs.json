@@ -9748,7 +9748,7 @@
     "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8274095"
   },
   "https://rockwellautomation.wd1.myworkdayjobs.com/en-us/external_rockwell_automation/job/milwaukee-wisconsin-united-states/intern--firmware-engineering_r26-7922-1": {
-    "title": "Intern, Firmware Engineering",
+    "title": "Intern - Firmware Engineering",
     "url": "https://rockwellautomation.wd1.myworkdayjobs.com/en-US/external_rockwell_automation/job/Milwaukee-Wisconsin-United-States/Intern--Firmware-Engineering_R26-7922-1"
   },
   "https://cisco.wd5.myworkdayjobs.com/en-us/cisco_careers/job/kanata-ontario-canada/software-developer-embedded-systems-ii--co-op----canada_2024136": {
@@ -13528,7 +13528,7 @@
     "url": "https://apply.workable.com/infleqtion/j/08C5925B21/apply"
   },
   "https://recruiting.paylocity.com/recruiting/jobs/details/4746318": {
-    "title": "Software/Firmware Engineering Internship/Co-Op",
+    "title": "Software/Firmware Engineer Intern/Co-op",
     "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746318"
   },
   "https://www.tesla.com/careers/search/job/293546": {
@@ -13650,5 +13650,21 @@
   "https://careers.ibm.com/en_us/careers/jobdetail?jobid=132416": {
     "title": "Microarchitecture / Software Intern - AI Accelerators Research",
     "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132416"
+  },
+  "https://lockheedmartin.eightfold.ai/careers/job/996478561980": {
+    "title": "Electrical Engineer Intern - Electronics, RMS Manufacturing",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478561980"
+  },
+  "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobid=9201494954355_1&requisitionid=9201494954355_1": {
+    "title": "Embedded Software Engineer Intern",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=9201494954355_1&requisitionId=9201494954355_1"
+  },
+  "https://jobs.smartrecruiters.com/solidigm/744000147613769-2027-graduate-software-firmware-ai-engineering-internships-us?oga=true": {
+    "title": "2027 Graduate Software - Firmware & AI Engineering Internships - US",
+    "url": "https://jobs.smartrecruiters.com/Solidigm/744000147613769-2027-graduate-software-firmware-ai-engineering-internships-us?oga=true"
+  },
+  "https://jobs.smartrecruiters.com/solidigm/744000147613629-2027-undergraduate-software-development-firmware-engineering-internships-us?oga=true": {
+    "title": "2027 Undergraduate Software Development & Firmware Engineering Internships - US",
+    "url": "https://jobs.smartrecruiters.com/Solidigm/744000147613629-2027-undergraduate-software-development-firmware-engineering-internships-us?oga=true"
   }
 }
