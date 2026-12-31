@@ -13536,11 +13536,11 @@
     "url": "https://www.tesla.com/careers/search/job/293546"
   },
   "https://baxter.wd1.myworkdayjobs.com/en-us/baxter/job/raleigh-north-carolina/intern---embedded-software---r-d_jr-214615-1": {
-    "title": "Embedded Software Intern - R&D",
+    "title": "Intern - Embedded Software - R&D",
     "url": "https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern---Embedded-Software---R-D_JR-214615-1"
   },
   "https://baxter.wd1.myworkdayjobs.com/en-us/baxter/job/round-lake-illinois/intern---r-d---embedded-software_jr-214617-1": {
-    "title": "Research and Development Intern - Embedded Software",
+    "title": "Intern - R&D - Embedded Software",
     "url": "https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---R-D---Embedded-Software_JR-214617-1"
   },
   "https://baxter.wd1.myworkdayjobs.com/en-us/baxter/job/round-lake-illinois/intern---r-d---electrical-engineering_jr-214560-1": {
@@ -13918,5 +13918,9 @@
   "https://elhe.fa.us8.oraclecloud.com/hcmui/candidateexperience/en/sites/pro/job/2528": {
     "title": "Radiation-Hardened Electronics Simulation Intern",
     "url": "https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2528"
+  },
+  "https://go.vansh.nyc/2dl": {
+    "title": "Embedded Software Engineer Intern",
+    "url": "https://go.vansh.nyc/2dL"
   }
 }
