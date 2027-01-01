@@ -1,8 +1,8 @@
 # Open roles right now
 
-_Auto-generated each run; do not hand-edit. Last update: 2027-01-01 08:02 UTC. 541 posting(s) currently open and matching filters._
+_Auto-generated each run; do not hand-edit. Last update: 2027-01-01 17:17 UTC. 543 posting(s) currently open and matching filters._
 
-## AUTO-DISCOVER (all boards found in trackers) (67)
+## AUTO-DISCOVER (all boards found in trackers) (68)
 
 - [neuralink — Electrical Engineer Intern, Implant Embedded Systems](https://boards.greenhouse.io/neuralink/jobs/7702527003?gh_jid=7702527003) — Austin, Texas, United States; South San Francisco, California, United States
 - [neuralink — Electrical Engineer Intern, Robotics and Surgery Engineering](https://boards.greenhouse.io/neuralink/jobs/6607398003?gh_jid=6607398003) — South San Francisco, California, United States
@@ -13,21 +13,22 @@ _Auto-generated each run; do not hand-edit. Last update: 2027-01-01 08:02 UTC. 5
 - [WesternDigital — Intern, Firmware Engineering](https://jobs.smartrecruiters.com/WesternDigital/744000167364669) — Petaling Jaya, Selangor, my
 - [skydio — Electrical Engineer Intern](https://jobs.ashbyhq.com/skydio/57336f0f-a8ed-4ede-b6da-d399e5335fe4) — San Mateo, California, United States
 - [doordashusa — Electrical Engineer, Intern - Labs (Summer 2027)](https://job-boards.greenhouse.io/doordashusa/jobs/8274095) — Oakland, CA
-- [primordiant — Intern, Robot Hardware](https://jobs.ashbyhq.com/primordiant/3c8e2384-c723-4706-9b17-b990ba87402f) — Menlo Park
 - [overviewenergy — Embedded Systems Intern](https://jobs.ashbyhq.com/overviewenergy/c6f13e87-c70c-411d-9bd3-7d3484c56849) — Ashburn HQ
 - [overviewenergy — Electrical Engineering Intern](https://jobs.ashbyhq.com/overviewenergy/fa1d2be7-8968-4ca1-b8da-84060fab8be0) — Ashburn HQ
+- [primordiant — Intern, Robot Hardware](https://jobs.ashbyhq.com/primordiant/3c8e2384-c723-4706-9b17-b990ba87402f) — Menlo Park
 - [infleqtion — Summer 2027 Embedded Systems Intern - Distributed Online Decoders](https://apply.workable.com/j/27D1E1EC6A) — Louisville, Colorado, United States
 - [infleqtion — Summer 2027 Embedded Systems Intern - Hardware Acceleration for QEC](https://apply.workable.com/j/588EF5FDD7) — Louisville, Colorado, United States
 - [infleqtion — Summer 2027 Embedded Systems Intern - Time-Sensitive Networks](https://apply.workable.com/j/08C5925B21) — Louisville, Colorado, United States
 - [apex-technology-inc — Software Engineering Internship, Embedded Systems (Spring or Summer 2027)](https://jobs.ashbyhq.com/apex-technology-inc/4203604c-2330-4c89-8432-37af718a6bda) — Los Angeles
-- [evolv-technology — Electrical Engineering Intern (Summer 27')](https://apply.workable.com/j/0419C27B80) — Waltham, Massachusetts, United States
 - [andurilindustries — 2027 Electrical Engineer Intern](https://boards.greenhouse.io/andurilindustries/jobs/5148101007?gh_jid=5148101007) — Atlanta, Georgia, United States; Boston, Massachusetts, United States; Broomfield, Colorado, United States; Colorado Springs, Colorado, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Irvine, California, United States; Reston, Virginia, United States; Seattle, Washington, United States
+- [evolv-technology — Electrical Engineering Intern (Summer 27')](https://apply.workable.com/j/0419C27B80) — Waltham, Massachusetts, United States
 - [planetlabs — Intern, RF Engineer](https://job-boards.greenhouse.io/planetlabs/jobs/8458221) — San Francisco, CA
 - [raveaerospace — Intern - Hardware Technical Project Management](https://apply.workable.com/j/94E5006A83) — Brea, California, United States
 - [samsungresearchamericainternship — 2027 Summer Intern, AI Algorithm Design for 6G Wireless Communication](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8962812002) — 6105 Tennyson Pkwy, Suite 300, Plano TX 75024
 - [samsungresearchamericainternship — 2027 Summer Intern, AI Wireless Research](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/9001225002) — 6105 Tennyson Pkwy, Suite 300, Plano TX 75024
 - [samsungresearchamericainternship — 2027 Summer Intern, Wireless Connectivity & AI Incubation Research](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971836002) — 6105 Tennyson Pkwy, Suite 300, Plano TX 75024
 - [rocketlab — Electrical Engineering Intern Summer 2027](https://job-boards.greenhouse.io/rocketlab/jobs/7990683003) — Long Beach, CA · Pasadena, CA
+- [until — Hardware Intern, Instrument Fabrication](https://jobs.lever.co/until/42ef2e0b-9320-40f6-80fd-dfd87bb90d46) — Bay Area
 - [samsungsemiconductor — Intern, AI System Architecture Research Scientist](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8197305003) — San Jose, California, United States
 - [samsungsemiconductor — Intern, Architecture Research Engineer (Agentic AI Workload Characterization)](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208600003) — San Jose, California, United States
 - [samsungsemiconductor — Intern, Architecture Research Engineer (MoE Placement for Serving at Scale)](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208494003) — San Jose, California, United States
@@ -38,22 +39,23 @@ _Auto-generated each run; do not hand-edit. Last update: 2027-01-01 08:02 UTC. 5
 - [starfish-space-inc — Electrical Engineering Intern](https://jobs.ashbyhq.com/starfish-space-inc/b7507c26-5153-4cb7-a754-683218178a4c) — Tukwila, Washington
 - [tactilemedical — Digital Firmware Engineer Intern](https://job-boards.greenhouse.io/tactilemedical/jobs/4533268009) — Minneapolis, Minnesota
 - [sharkninjaoperatingllc — Summer 2027 Electrical Engineering Intern (May to August)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4723161006) — Needham, MA, United States
+- [fireflyspace — Internship - Electrical Engineering - Summer 2027](https://fireflyspace.wd115.myworkdayjobs.com/en-US/firefly/job/Cedar-Park-TX/Internship---Electrical-Engineering---Summer-2027_JR100493) — Cedar Park, TX
 - [pacificfusion — Summer 2027 Controls Electrical Engineer Internship](https://job-boards.greenhouse.io/pacificfusion/jobs/4505719009) — San Leandro, CA
 - [reliable-robotics — FPGA Engineering Intern (Summer 2027)](https://jobs.ashbyhq.com/reliable-robotics/131987a0-ede9-4291-9cd2-1aaadabd2a54) — Mountain View, CA
-- [vital-lyfe — Electrical Engineering Internship - Summer 2027](https://jobs.ashbyhq.com/vital-lyfe/e18ed2cd-2172-4971-8de0-c52a875b9fd0) — Los Angeles - Greater Area
 - [muonspace — Mission Architecture Intern (Summer 2027)](https://job-boards.greenhouse.io/muonspace/jobs/5252672007) — Woodbridge, VA
-- [REGENT — Radar Signal Processing Intern (Summer)](https://jobs.ashbyhq.com/REGENT/2b98602b-2060-45c7-a916-ae7ca9656fd3) — North Kingstown, Rhode Island, USA
+- [vital-lyfe — Electrical Engineering Internship - Summer 2027](https://jobs.ashbyhq.com/vital-lyfe/e18ed2cd-2172-4971-8de0-c52a875b9fd0) — Los Angeles - Greater Area
 - [shield — Electrical Engineering - 2027 January Co-Op](https://jobs.ashbyhq.com/shield/7c6f4d6d-fac0-4d71-9d4e-7581db11dc33) — San Diego, CA, US
 - [shield — Summer 2027 - Electrical Engineering Intern](https://jobs.ashbyhq.com/shield/c546e532-4378-41d3-8ef3-4861cc3427e6) — Dallas, TX, US
 - [shield — June 2027 Co-Op - Electrical Engineering Inter](https://jobs.ashbyhq.com/shield/e7d4bfb2-db9c-47ae-a5d0-8c9ce6a702d0) — Dallas, TX, US
 - [shield — 2027 June Co-op - Electrical Engineering, Hardware Test - 6382](https://jobs.ashbyhq.com/shield/0f594320-1dba-406e-93c9-97c8396297ef) — Seattle, WA, US
+- [REGENT — Radar Signal Processing Intern (Summer)](https://jobs.ashbyhq.com/REGENT/2b98602b-2060-45c7-a916-ae7ca9656fd3) — North Kingstown, Rhode Island, USA
 - [pivotal — Internship, Electrical Engineering (Summer 2027)](https://jobs.lever.co/pivotal/442a0450-f911-4ac1-a112-03374217f7fb) — Palo Alto, CA
 - [resurgent-industries — Electrical Engineer (Entry-Level / Intern)](https://jobs.ashbyhq.com/resurgent-industries/5c198a8e-a24b-4ecf-8a30-806e45a44706) — Austin
 - [inversionspace — RF Engineer - Summer Internship 2027](https://job-boards.greenhouse.io/inversionspace/jobs/4743497005) — Playa Vista, California, United States
+- [solopulseco — Radar Digital Signal Processing (DSP) Intern/Co-Op](https://jobs.lever.co/solopulseco/663eecca-0951-4354-9a0f-14b52aa72ab9) — Peachtree Corners, GA
 - [zoox — Hardware Engineer Intern, Manufacturing Operations (Summer 2027)](https://jobs.lever.co/zoox/53f5297a-fe30-4e1e-ab1c-96db5b23eded) — Foster City, CA
 - [zoox — Hardware Engineer Intern, Vehicle Development (Summer 2027)](https://jobs.lever.co/zoox/0accbf9e-9b09-4733-b495-fb6dce13ba62) — Foster City, CA
 - [zoox — Hardware Engineer Intern, Vehicle Systems (Summer 2027)](https://jobs.lever.co/zoox/0c32245b-f51d-40d2-8e57-a0be1b744c5b) — Foster City, CA
-- [solopulseco — Radar Digital Signal Processing (DSP) Intern/Co-Op](https://jobs.lever.co/solopulseco/663eecca-0951-4354-9a0f-14b52aa72ab9) — Peachtree Corners, GA
 - [formlabsinternships — Electrical Engineering Intern (Summer 2027)](https://job-boards.greenhouse.io/formlabsinternships/jobs/8381504) — Somerville, MA
 - [formlabsinternships — Hardware R&D Engineering Intern (Summer 2027)](https://job-boards.greenhouse.io/formlabsinternships/jobs/8381593) — Somerville, MA
 - [formlabsinternships — Hardware Reliability Intern (Summer 2027)](https://job-boards.greenhouse.io/formlabsinternships/jobs/8381587) — Somerville, MA
@@ -61,16 +63,15 @@ _Auto-generated each run; do not hand-edit. Last update: 2027-01-01 08:02 UTC. 5
 - [voyagertechnologiesinc — 2027 Electrical Engineer Intern ](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4423280009) — Long Beach
 - [bedrock-robotics — 2027 Internship Hardware Engineer, Machine Integration & Test](https://jobs.ashbyhq.com/bedrock-robotics/c9c08251-6a42-4f9c-be4d-2621995cc8f9) — San Francisco, CA
 - [bedrock-robotics — 2027 Internship Hardware Engineer](https://jobs.ashbyhq.com/bedrock-robotics/949feb1b-c60f-43c5-94de-7dd9cd70ba4a) — San Francisco, CA
+- [acronaviation — Electrical Engineer Intern - St. Pete Site](https://jobs.lever.co/acronaviation/0cd327f1-0f91-41d0-8b88-093a084fb082) — St Petersburg, FL
 - [saronic — Electrical Engineer Intern (Summer 2027)](https://jobs.ashbyhq.com/saronic/c7779462-3c4c-44d9-8314-1be93a0e478a) — Austin, TX
+- [xcimer — Summer 2027 Internship - Electrical Engineering](https://jobs.lever.co/xcimer/87bceb04-faeb-4365-9fed-d8f5cd3fb8ac) — Denver, CO
 - [Fab2 — Electrical Engineering Intern - Summer](https://jobs.ashbyhq.com/Fab2/aec19ef8-2257-4295-abc2-87afd05224ae) — San Francisco Office
 - [Fab2 — Electrical Engineering Intern, High Frequency Power Electronics - Summer](https://jobs.ashbyhq.com/Fab2/b3628272-a336-4dd6-968d-041bc4de5bc5) — San Francisco Office
-- [acronaviation — Electrical Engineer Intern - St. Pete Site](https://jobs.lever.co/acronaviation/0cd327f1-0f91-41d0-8b88-093a084fb082) — St Petersburg, FL
-- [xcimer — Summer 2027 Internship - Electrical Engineering](https://jobs.lever.co/xcimer/87bceb04-faeb-4365-9fed-d8f5cd3fb8ac) — Denver, CO
 - [syskahennessy — Electrical Engineering Summer Intern](https://job-boards.greenhouse.io/syskahennessy/jobs/8178057) — Tampa, FL
 - [syskahennessy — Electrical Engineer Summer Intern](https://job-boards.greenhouse.io/syskahennessy/jobs/8177291) — San Francisco, CA · Charlotte, NC
 - [ambarella — Software Architecture Engineer Intern](https://ambarella.wd108.myworkdayjobs.com/en-US/ambarella/job/US-Headquarters/Software-Architecture-Engineer-Intern_JR100365) — US Headquarters
 - [ambarella — ASIC Design Engineer Intern](https://ambarella.wd108.myworkdayjobs.com/en-US/ambarella/job/US-Headquarters/ASIC-Design-Engineer-Intern_JR100357) — US Headquarters
-- [until — Hardware Intern, Instrument Fabrication](https://jobs.lever.co/until/42ef2e0b-9320-40f6-80fd-dfd87bb90d46) — Bay Area
 
 ## Amazon (AWS / Robotics / all) (8)
 
@@ -121,6 +122,10 @@ _Auto-generated each run; do not hand-edit. Last update: 2027-01-01 08:02 UTC. 5
 ## Page: Cerebras (1)
 
 - [Page: Cerebras — Page changed - check Page: Cerebras (may mean applications opened)](https://cerebras.ai/careers)
+
+## Page: DOE SULI (1)
+
+- [Page: DOE SULI — Page changed - check Page: DOE SULI (may mean applications opened)](https://science.osti.gov/wdts/suli)
 
 ## Page: EnCharge AI (1)
 
