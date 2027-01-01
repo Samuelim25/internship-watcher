@@ -14002,5 +14002,17 @@
   "pw::https://careers.seagate.com/::#5fecf29568bc90fe": {
     "title": "Page changed - check Page: Seagate (may mean applications opened)",
     "url": "https://careers.seagate.com/"
+  },
+  "https://go.vansh.nyc/2dz": {
+    "title": "Software Engineer Intern, Power Electronics",
+    "url": "https://go.vansh.nyc/2dZ"
+  },
+  "pw::https://cerebras.ai/careers::#5fecf29568bc90fe": {
+    "title": "Page changed - check Page: Cerebras (may mean applications opened)",
+    "url": "https://cerebras.ai/careers"
+  },
+  "pw::https://careers.l3harris.com/en/new-grads-and-interns::#5fecf29568bc90fe": {
+    "title": "Page changed - check Page: L3Harris (new grads & interns) (may mean applications opened)",
+    "url": "https://careers.l3harris.com/en/new-grads-and-interns"
   }
 }
