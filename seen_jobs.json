@@ -14018,5 +14018,17 @@
   "pw::https://careers.arm.com/search-jobs/intern/::#5fecf29568bc90fe": {
     "title": "Page changed - check Page: Arm (may mean applications opened)",
     "url": "https://careers.arm.com/search-jobs/intern/"
+  },
+  "https://www.amazon.jobs/jobs/10640394/apply": {
+    "title": "Cloud Hardware Development Engineer intern - Summer 2027",
+    "url": "https://www.amazon.jobs/jobs/10640394/apply"
+  },
+  "https://elhe.fa.us8.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1002/job/2517": {
+    "title": "Embedded Software Engineering Intern - Summer 2027",
+    "url": "https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2517"
+  },
+  "pw::https://www.jhuapl.edu/careers/internships::#45fca77f9d934183": {
+    "title": "Page changed - check Page: Johns Hopkins APL (may mean applications opened)",
+    "url": "https://www.jhuapl.edu/careers/internships"
   }
 }
